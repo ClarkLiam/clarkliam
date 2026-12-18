@@ -14,4 +14,4 @@ Based in **Germany**, I am a young developer skilled in multiple programming lan
 
 ![Liam's Stats](https://github-readme-stats-liam-clarks-projects-07b5cb2a.vercel.app/api?username=clarkliam&theme=dark&hide_border=true&include_all_commits=true&show=reviews,prs_merged_percentage&count_private=true&show_icons=true)  
 ![clarkliam's Streak](https://github-readme-streak-stats.herokuapp.com/?user=clarkliam&theme=dark&hide_border=true)  
-![clarkliam's Top Languages](https://github-readme-stats-liam-clarks-projects-07b5cb2a.vercel.app/api/top-langs/?username=clarkliam&theme=dark&show_icons=true&hide_border=true&layout=compact)
+![clarkliam's Top Languages](https://github-readme-stats-liam-clarks-projects-07b5cb2a.vercel.app/api/top-langs/?username=clarkliam&theme=dark&show_icons=true&hide_border=true&layout=compact&langs_count=8)
